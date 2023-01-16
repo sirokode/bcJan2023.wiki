@@ -23,3 +23,10 @@
  * **more** : show paged contents
  * **tail**: show last part of the file
  * * usually used with number of lines, eg, tail -200 server.log
+ #### Tips
+* You can append to a file by >>, so echo "hey there" `>>` blue.txt
+* You can overwrite by `>`, eg, echo "hey there amigo" `>` blue.txt
+
+So you can empty a file by overwriting as:
+* `>` blue.txt it
+* echo /dev/null `>` blue.txt
