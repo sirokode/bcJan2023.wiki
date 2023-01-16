@@ -1,4 +1,7 @@
 ## 👋 Common Linux Commands! Google for usage examples
+Generally, all commands can be controlled further by adding switches, a - followed by the control character.
+
+To find out more, look at the manual for that command, ie do `man command` ie man followed by the the-command-of-interest.
  * **sudo**: take temporary sudo/root privileges
  * **pwd**: where am I?
  * **ls**:  list directory contents
@@ -11,7 +14,7 @@
  * **rmdir**: remove directory
  * **rm** : remove file or directory
  * * for directory, add -r switch to make it recursive
- * * to force removed add -f switch
+ * * to force removal add the -f switch
  * **touch**: create a file.
  * * touch will overwrite unless you specify not to
  * * `>` will also create a file if it does not exist, or truncate it
@@ -22,7 +25,9 @@
  * **cat**: show contents of a file
  * **more** : show paged contents
  * **tail**: show last part of the file
- * * usually used with number of lines, eg, tail -200 server.log
+ * * usually used with number of lines, e.g., tail -200 server.log
+ * **man**: manual for a command
+ * * example to find more about mkdir, type `man mkdir`
  #### Tips
 * You can append to a file by >>, so echo "hey there" `>>` blue.txt
 * You can overwrite by `>`, eg, echo "hey there amigo" `>` blue.txt
