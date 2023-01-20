@@ -28,16 +28,17 @@ Housekeeping commands
 
 ### File  management
 * **chmod ugo**
-**  chmod 0777
-**  **chmod** + or -, w, r x
-* **chown** user:group
+**  chmod 0777**
+**  chmod Can use `+ or -, w, r x`
+* chown user:group
 
 ### execute bash script or shell commands
 * **./<script name>**
 
 ### Install applications
-* **apt get update** First update system
-* **apt get install** <name of app> then install, consult developer info for how to
+* **apt update** First update system
+* * sometimes it may be `apt get update`
+* **apt install** <name of app> then install, consult developer info for how to
 * **Remove** application May be involved, 
 **  Application write to many places
 **  Uninstall may not completely remove all, 
