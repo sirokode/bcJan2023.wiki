@@ -16,8 +16,14 @@ View branches (* is the active one)
 
 `git checkout dev`
 
-### Optional Create branch dev2 and check it out( ie switch to it)
+### [Optional] Create branch dev2 and check it out( ie switch to it)
 `git checkout -b dev2`
+
+### [Optional] make current branch main
+
+Note: this change is only in local repo, you need do more to update in remote
+
+`git branch -M main`
 
 ### Push to repo
 
