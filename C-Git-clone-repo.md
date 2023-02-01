@@ -7,6 +7,8 @@ Assuming you need pick up what others have done on the repo, you pull
 
 `git pull`
 
+
+
 ### Branching
 You typically can create a branch and can switch between branches as needed
 
@@ -22,17 +24,6 @@ View branches (* is the active one)
 ### Switch to (checkout) another branch
 
 `git checkout branch-name`
-
-### [Optional] Create branch dev2 and check it out( ie switch to it) a the same time
-You can combine the two steps into one by
-
-`git checkout -b dev2`
-
-### [Optional] make current branch the main main
-
-Note: this change is only in local repo, you need do more to update in remote
-
-`git branch -M main`
 
 ### Merge branches
 Say you had branched( off of main) and worked and are ready to merge back to (say)main. You do a merge.
@@ -54,3 +45,26 @@ Generally, you push to main branch or  (own) branch.
 Assumes origin is set (e.g current repo was a clone), otherwise set origin first (ie URL of remote repo)
 
 `git push origin main`
+
+***
+
+### [Optional] Create branch dev2 and check it out( ie switch to it) a the same time
+You can combine the two steps into one by
+
+`git checkout -b dev2`
+
+### [Optional] make current branch the main main
+
+Note: this change is only in local repo, you need do more to update in remote
+
+`git branch -M main`
+
+### [Optional] Checkout a remote branch
+You need to fetch and then checkout a remote(eg another dev's) branch
+
+`git fetch --all`
+
+`git checkout <the-remote-branch>`
+
+Old git style of the above process same was
+`git checkout -b <the-remote-branch> origin/<the-remote-branch>`
