@@ -17,7 +17,8 @@ To set up Jenkins CI/CD Server, the following installs are  needed:
 
 ### Install maven
 `cd /tmp &&
-sudo wget https://dlcdn.apache.org/maven/maven-3/3.8.6/binaries/apache-maven-3.8.6-bin.tar.gz &&
+//sudo wget https://dlcdn.apache.org/maven/maven-3/3.8.6/binaries/apache-maven-3.8.6-bin.tar.gz 
+sudo wget https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.8.6/apache-maven-3.8.6-bin.tar.gz &&
 sudo tar -xzf apache-maven-3.8.6-bin.tar.gz -C  /opt/`
 
 ### Set env variables (permanently)
