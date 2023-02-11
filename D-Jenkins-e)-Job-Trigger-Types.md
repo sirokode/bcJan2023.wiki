@@ -14,5 +14,8 @@ Create a Jenkins users
 
 Create a remote triggered job, save URL
 
+
+`EG: JENKINS_URL/job/remote_call/build?token=TOKEN_NAME`
+
 Provide URL to a user
 
