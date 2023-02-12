@@ -1,6 +1,6 @@
 ## Plugins needed
 * Cobertura ( -for code coverage)
-* PMD programming mistake detector (- for code review)
+* PMD programming mistake detector (- for code review) aka Warnings Next Generation plugin
 * Build pipeline  1.5.8 very old, has issues ( - may instead use others pre-installed)
 
 ## Test
