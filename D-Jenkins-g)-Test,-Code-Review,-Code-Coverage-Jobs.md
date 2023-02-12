@@ -1,7 +1,7 @@
 ## Plugins needed
-* Cobertura-( for code coverage)
+* Cobertura ( -for code coverage)
 * PMD programming mistake detector (- for code review)
-* Build pipeline
+* Build pipeline  1.5.8 very old, has issues ( - may instead use others pre-installed)
 
 ## Test
 
