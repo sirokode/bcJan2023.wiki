@@ -22,7 +22,7 @@ Set target as : target/surefire-reports/*.xml
 
 Save
 
-To view test results in graphical format, may need a plugin
+To view test results in graphical format, may need to have at least 2 builds( and right plugin)
 
 ## Code Review
 
