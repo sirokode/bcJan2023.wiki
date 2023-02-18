@@ -53,3 +53,4 @@ Go to a Jenkins job -> configure --> General tab ---> select Restrict where the 
 
 This means the job will be run (the build will happen)  on the node machine
 
+If you check the console output, you will see where the workspace for current job is located, in this case, the worker node
