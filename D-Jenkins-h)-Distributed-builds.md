@@ -7,9 +7,9 @@ Create two nodes to ack as worker nodes for Jenkins
 Jenkins will depend on this user
 * Then sudo su - 
 * Create user using script
-* cd /home/apollox
+* cd /home/apollo
 * Create a directory called node_data
-* chown -R groupx:groupx /home/apollox/node_data
+* chown -R apollo:groupx /home/apollo/node_data
 
 ### Install JAVA
 
@@ -30,10 +30,10 @@ source /etc/profile`
 
 ## Config Jenkins to use nodes for builds
 
-11. Look for manage nodes and you will see only 1 master mashine
-12. Select new node give it a name (jenkins worker nodes) the select permanent agent
+11. Look for manage nodes and you will see only 1 master machine
+12. Select new node give it a name (jenkins worker nodes) then, select permanent agent
 13. Number of executes: select 2 (If you need multiple jobs run at a time)
-14. Root directory </home/apollox/node_data>
+14. Root directory </home/apollo/node_data>
 15. Labels give it a label, eg label1
 16. Usage (select use this node as much as possible)
 17. Launch method basically how to launch the slave (launch agent via ssh)
