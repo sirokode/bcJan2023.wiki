@@ -30,10 +30,10 @@ source /etc/profile`
 
 ## Config Jenkins to use nodes for builds
 
-1. Manage Jenkins, Manage nodes.  You will see only 1 master machine
-2. Select new node give it a name (jenkins worker nodes) then, select permanent agent
+1. Manage Jenkins, Manage nodes.  You will see only 1 "master" machine
+2. Select new node give it a name (eg "jenkins_worker" ) then, select "permanent agent"
 3. Number of executes: select 2 (If you need multiple jobs run at a time)
-4. Root directory </home/apollo/node_data>
+4. Root directory : the location of </home/apollo/node_data>
 5. Labels give it a label, e.g nodelabel1
 6. Usage (select use this node as much as possible)
 7. Launch method:  how to launch the worker: (select launch agent via ssh)
