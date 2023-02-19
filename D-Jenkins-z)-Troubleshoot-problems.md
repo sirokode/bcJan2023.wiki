@@ -23,4 +23,5 @@ The user account does not own the data folder in the node
 ### Plugins error
 
 Update the plugin or disable it
+
 To update, Manage Plugins-> Installed Plugins --> Advanced --> Update or upload
