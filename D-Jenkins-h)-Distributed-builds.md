@@ -11,18 +11,18 @@ Jenkins will depend on this user
 * Create a directory called node_data
 * chown -R apollo:groupx /home/apollo/node_data
 
-### Install JAVA
+### Step 3 Install JAVA
 
 `sudo add-apt-repository ppa:openjdk-r/ppa &&
 sudo apt-get update &&
 sudo apt-get install -y openjdk-11-jdk`
 
-### Install Maven 
+### Step 4 Install Maven 
 
 `cd /tmp ; sudo wget https://dlcdn.apache.org/maven/maven-3/3.8.6/binaries/apache-maven-3.8.6-bin.tar.gz
 cd /tmp ; sudo tar -xzf apache-maven-3.8.6-bin.tar.gz -C  /opt/`
 
-### Set Env Variables to profile
+### Step 5 Set Env Variables to profile
 
 `sudo echo "MAVEN_HOME=\"/opt/apache-maven-3.8.6\"" >> /etc/profile &&
 sudo echo "JAVA_HOME=\"/usr/lib/jvm/java-11-openjdk-amd64\"" >> /etc/profile &&
