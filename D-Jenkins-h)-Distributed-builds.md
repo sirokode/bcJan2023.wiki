@@ -35,10 +35,10 @@ source /etc/profile`
 4. Root directory : the location of </home/apollo/node_data>
 5. Labels give it a label, e.g nodelabel1
 6. Usage (select use this node as much as possible)
-7. Launch method:  how to launch the worker: (select launch agent via ssh)
+7. Launch method:  select launch agent via ssh
 8. Host (ip address for the node)
-9. Create jenkins credentials
-10. Host Key verification: No host key verification
+9. Create a new jenkins credentials- the credentials of user in node
+10. Host Key verification: No host key verification Strategy
 11. Keep the agent online as much as possible
 12. Node Properties select tool location AND add java & maven locations the save 
 13. Should successfuly connect and be online.
