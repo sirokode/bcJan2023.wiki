@@ -19,8 +19,7 @@ sudo apt-get install -y openjdk-11-jdk`
 
 ### Step 4 Install Maven 
 
-`cd /tmp ; sudo wget https://dlcdn.apache.org/maven/maven-3/3.8.6/binaries/apache-maven-3.8.6-bin.tar.gz
-cd /tmp ; sudo tar -xzf apache-maven-3.8.6-bin.tar.gz -C  /opt/`
+`cd /tmp && sudo wget https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.8.6/apache-maven-3.8.6-bin.tar.gz && sudo tar -xzf apache-maven-3.8.6-bin.tar.gz -C  /opt/`
 
 ### Step 5 Set Env Variables to profile
 
