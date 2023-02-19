@@ -1,8 +1,8 @@
-## Create nodes
+## Step 1 Create nodes
 
 Create two nodes to ack as worker nodes for Jenkins
 
-### Create a user
+### Step 2 Create a user on nodes
 
 Jenkins will depend on this user
 * Then sudo su - 
