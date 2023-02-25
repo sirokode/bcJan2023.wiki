@@ -6,7 +6,7 @@
 ## Configure ansible
 
 
-Asnisble installed at? How do you check? 
+Ansible installed at? How do you check? 
 
 There are two configuration files.
 
