@@ -12,6 +12,10 @@ Playbook executed via
 
 `ansible-playbook the-yaml-file`
 
+You can override applicable collections via -l switch
+
+`ansible-playbook p.yml -l server1`
+
 ### Example shell yaml
 
 `- name: Example notice indent of 2`
@@ -23,3 +27,12 @@ Playbook executed via
 `    cmd: ls`
 
 `    chdir: /etc`
+
+
+## Common gotchas
+
+1. Indention mistakes
+
+1. Authentication missing
+
+1. Permission issues
