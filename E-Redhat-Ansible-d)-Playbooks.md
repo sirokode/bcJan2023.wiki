@@ -28,6 +28,72 @@ You can override applicable collections via -l switch
 
 `    chdir: /etc`
 
+### Copy file
+
+`- name: Copy file with owner and permissions`
+
+`  copy:`
+
+`    src: /srv/myfiles/foo.conf`
+
+`    dest: /etc/foo.conf`
+
+`    owner: foo`
+
+`    group: foo`
+
+`    mode: '0644'`
+
+That should fail.
+
+That should fail, but with become, should pass
+
+NB: become is for remote, not local(@controller). If need read privileges on src file, have task that grants read to others first ( o+r)
+
+### Copy part 2
+
+`- name: Copy file with owner and permissions`
+
+`  become: yes`
+
+If source requires read permission, have task to do that first : o+r first
+
+### Tasks
+You can group multiple tasks under tasks
+
+`- name: Copy file with reader allow reads permissions`
+
+`  tasks:`
+
+`   - hosts: localhost`
+
+`      become: true`
+
+`      name: provide o+r privileges for source`
+
+`        - file:`
+
+`          path: /home/ubuntu/foo.conf`
+
+`          mode: o+r`
+
+`  
+`    - hosts: test`
+
+`      become: yes`
+
+`      copy:`
+
+`        src: /home/ubuntu/foo.conf`
+
+`        dest: /etc/foo.conf`
+
+`        owner: foo`
+
+`        group: foo`
+
+`        mode: '0644'`
+
 
 ## Common gotchas
 
