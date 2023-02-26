@@ -64,7 +64,4 @@ Test ping nodes:
 
 `ansible all –m ping​`
 
-`anisble all –m ping –u apollo –k`
-
-`ansible all –m ping​`
 
