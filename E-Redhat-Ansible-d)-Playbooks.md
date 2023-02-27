@@ -16,17 +16,34 @@ You can override applicable collections via -l switch
 
 `ansible-playbook p.yml -l server1`
 
+### Formatt
+
+The formal of the playbook is as follows ( see ansible docs for more info)
+
+`---`
+
+` - hosts: the hosts`
+
+`   tasks:`
+
+`    - name: the human readable task`
+
+`      module:`
+
+`        module args`
+
+
 ### Example shell yaml
 
-`- name: Example notice indent of 2`
+`---1
 
-`  hosts: the-applicable-hosts`
+` - hosts: the-applicable-hosts`
 
-`  ansible.builtin.shell: `
+`   ansible.builtin.shell: `
 
-`    cmd: ls`
+`     cmd: ls`
 
-`    chdir: /etc`
+`     chdir: /etc`
 
 ### Copy file
 
