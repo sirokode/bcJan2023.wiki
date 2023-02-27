@@ -119,3 +119,13 @@ You can group multiple tasks under tasks
 1. Authentication missing
 
 1. Permission issues
+
+## Other stuff
+
+See docs.ansible.com for more details or just google
+
+Examples:
+
+* Add debug info with register: thingy and -debug: thingy, see example in github
+* Multiple shell commands separated via |, see github example
+
