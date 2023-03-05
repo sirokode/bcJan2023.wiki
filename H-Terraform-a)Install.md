@@ -1,6 +1,6 @@
 Terraform is infrastructure  as Code (IaC), meaning, use code to provision various infrastructure pieces such as EC2, mostly on the cloud
 
-### Install terraform
+### Install terraform ( as ubuntu)
 
 `sudo curl -fsSL https://apt.releases.hashicorp.com/gpg | sudo apt-key add - `
 
