@@ -39,3 +39,8 @@ To see supported providers, [Terraform Registry](https://registry.terraform.io/b
 `export AWS_SECRET_ACCESS_KEY="asecretkey" `
 
 `export AWS_REGION="us-west-1" `
+
+## ALT
+You can also do aws configure to configure the credentials and then include them in the provider "aws" {} as
+
+`shared_credentials_files = ["~/.aws/credentials"]`
