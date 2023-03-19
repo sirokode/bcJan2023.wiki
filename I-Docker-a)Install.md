@@ -32,3 +32,7 @@ See the diagram for better details
 ## Location
 
 `/var/lib/docker`
+
+## Architecture
+
+Docker client <-> Docker Daemon <-> Dcoker Registry
