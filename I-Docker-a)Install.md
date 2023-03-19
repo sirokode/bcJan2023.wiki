@@ -27,7 +27,9 @@ See the diagram for better details
 
 ## Check status
 
-`services docker status`
+Docker runs as a service on the host, 
+
+`service docker status`
 
 ## Location
 
