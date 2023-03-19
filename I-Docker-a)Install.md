@@ -16,6 +16,13 @@ sudo apt-get install -y docker-ce docker-ce-cli containerd.io
 
 ## Check version
 
+## Architecture
+
+Client <-> Daemon <-> Registry
+
+See the diagram for better details
+
+
 `docker version`
 
 ## Check status
