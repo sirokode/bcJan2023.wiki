@@ -6,6 +6,7 @@ You can specify the port to access the container application
 ## View logs
 
 `docker ps -a`
+
 `docker logs -f container-id`
 
 ### view logs of stopped container
