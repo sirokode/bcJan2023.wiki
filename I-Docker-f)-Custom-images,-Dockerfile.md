@@ -21,4 +21,4 @@ You create the file, add instructions. Typically instructions are
 
 ### Build the image
 
-`docker built -t mynginx:1 .`
+`docker build -t mynginx:1 .`
