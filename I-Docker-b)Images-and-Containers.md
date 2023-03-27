@@ -32,6 +32,20 @@ can give it a runtime name
 
 ## Manager containers
 
+## List containers
+
+You can list only running or all
+
+`docker ps `
+
+`docker ps -a`
+
+The full(other) command is
+
+` docker container ls`
+
+`docker container ls -a`
+
 ### Stop container
 
 `docker ps -a `
@@ -56,6 +70,13 @@ NB: use of backticks
 Can also do
 
 `sudo docker kill $(docker ps -q)`
+
+## Prune (carefull)
+
+You can remove **ALL** non-active containers by prune
+
+`docker container prune`
+
 
 
 
