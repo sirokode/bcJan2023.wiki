@@ -77,6 +77,10 @@ You can remove **ALL** non-active containers by prune
 
 `docker container prune`
 
+Can also prune images
+
+`docker image prune`
+
 
 
 
