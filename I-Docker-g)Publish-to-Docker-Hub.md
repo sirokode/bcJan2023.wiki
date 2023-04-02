@@ -14,7 +14,7 @@ Assume have an account
 
 ` docker login`
 
-'docker logout`
+`docker logout`
 
 ### Tag and Push
 
