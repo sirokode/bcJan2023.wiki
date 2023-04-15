@@ -10,7 +10,7 @@ For example, three nginx containers as a service
 
 By default swarm is  not initiated/started, you need to start by running init
 
-## Starting swarm
+## Is Swarm available?
 
 `docker info` or
 
