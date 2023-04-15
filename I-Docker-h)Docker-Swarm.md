@@ -24,13 +24,13 @@ By default swarm is  not initiated/started, you need to start by running init
 
 Copy the init message to each node to make it join the swarm
 
-## Find join tokens
-
 The format is
 
 `docker swarm join --token <manager-or-worker-token>`
 
 In case the init message is no longer available, you can find the tokens.
+
+## Find join tokens
 
 ### Worker tokens
 
@@ -40,7 +40,7 @@ In case the init message is no longer available, you can find the tokens.
 
 `docker swarm join-token manager`
 
-When joining as manage, can specify the port the node will listen to connections on by 
+When joining as a manager, you can specify the port the node will listen to connections on by adding address flag
 
 `--listen-addr value`
 
@@ -50,9 +50,9 @@ The default(if unspecified) is to listen on 0.0.0.0:2377
 
 ## Manager node
 
-In simple cases 1 manager is ok, but a cluster may have 3-7 managers. The larger number, 7 is recommended.
+In simple cases, 1 manager is ok, but a cluster may have 3-7 managers. The larger number, 7, is recommended.
 
-The leader node is one of the manager nodes that controls the cluster. The leader node makes all of the swarm management and task orchestration decisions for the swarm. If the leader node becomes unavailable (eg  due to an outage or failure), a new leader node can be elected from among the managers using the Raft consensus algorithm.
+The leader node is one of the manager nodes that control the cluster. The leader node makes all of the swarm management and task orchestration decisions for the swarm. If the leader node becomes unavailable (eg due to an outage or failure), a new leader node can be elected from among the managers using the Raft consensus algorithm.
 
 ![](https://github.com/sirokode/code4/blob/main/swarm-diagram.png)
 
@@ -70,11 +70,11 @@ Manager can also leave swarm, but if add --force flag, all state is lost
 
 Docker containers on swarm are called services
 
-You typically  specify how many instances of containers are running at any one time
+You typically  specify how many instances of containers are running at any one time.
 
 ### Start a docker service
 
-To create a service names svc1, with 5 containers ( replicas)  listening at port 1234 on the host VM:
+To create a service named svc1, with five initial containers (replicas), listening at port 1234 on the host VM:
 
 ` docker service create --name svc1 --replicas 5 -p 1234:80 nginx `
 
