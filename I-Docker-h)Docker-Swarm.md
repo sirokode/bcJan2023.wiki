@@ -4,6 +4,10 @@ Docker swarm enables cluster of containers.
 
 Requires worker nodes to be attached to the docker manager. This enables high availability (ha) of services
 
+For example, three nginx containers as a service
+
+![](https://github.com/sirokode/code4/blob/main/services-diagram-nginx.png)
+
 By default swarm is  not initiated/started, you need to start by running init
 
 ## Starting swarm
@@ -49,6 +53,8 @@ The default(if unspecified) is to listen on 0.0.0.0:2377
 In simple cases 1 manager is ok, but a cluster may have 3-7 managers. The larger number, 7 is recommended.
 
 The leader node is one of the manager nodes that controls the cluster. The leader node makes all of the swarm management and task orchestration decisions for the swarm. If the leader node becomes unavailable (eg  due to an outage or failure), a new leader node can be elected from among the managers using the Raft consensus algorithm.
+
+![](https://github.com/sirokode/code4/blob/main/swarm-diagram.png)
 
 ### Leave a Swarm
 
